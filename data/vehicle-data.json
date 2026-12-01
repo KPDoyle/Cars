@@ -366,7 +366,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "expectedPrice": 34555,
       "anchors": [
@@ -376,7 +376,7 @@
       ],
       "contentHash": "e3a605bd1021feb6fa87",
       "observedPrice": 34555,
-      "observedAt": "2026-11-30T08:16:42.224Z"
+      "observedAt": "2026-12-01T01:58:14.884Z"
     },
     {
       "id": "kia-warranty",
@@ -385,7 +385,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "anchors": [
         "7 year",
@@ -401,17 +401,17 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
-      "status": "current",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
+      "status": "changed",
       "anchors": [
         "C-HR+",
         "Design",
         "77"
       ],
       "expectedPrice": 36150,
-      "contentHash": "13dc1b7acce445544b60",
-      "observedPrice": 36245,
-      "observedAt": "2026-11-30T08:16:42.224Z"
+      "contentHash": "6d7d11008bfc6aaafe93",
+      "observedPrice": 34670,
+      "observedAt": "2026-12-01T01:58:14.884Z"
     },
     {
       "id": "toyota-rav4",
@@ -420,16 +420,16 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
-      "status": "current",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
+      "status": "changed",
       "expectedPrice": 43845,
       "anchors": [
         "RAV4",
         "Plug-in"
       ],
-      "contentHash": "27aa7f6a6679b6415a31",
+      "contentHash": "91422fd43f8220d196b3",
       "observedPrice": 44195,
-      "observedAt": "2026-11-30T08:16:42.224Z"
+      "observedAt": "2026-12-01T01:58:14.884Z"
     },
     {
       "id": "toyota-warranty",
@@ -438,7 +438,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "anchors": [
         "10 years",
@@ -453,7 +453,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "expectedPrice": 33245,
       "anchors": [
@@ -462,7 +462,7 @@
       ],
       "contentHash": "638271c67086405ce58c",
       "observedPrice": 33245,
-      "observedAt": "2026-11-30T08:16:42.224Z",
+      "observedAt": "2026-12-01T01:58:14.884Z",
       "lastError": "HTTP 403"
     },
     {
@@ -472,7 +472,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "anchors": [
         "3 year",
@@ -489,7 +489,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "expectedPrice": 35450,
       "anchors": [
@@ -498,7 +498,7 @@
       ],
       "contentHash": "1f7589d0aad06cacad94",
       "observedPrice": 35195,
-      "observedAt": "2026-11-30T08:16:42.224Z"
+      "observedAt": "2026-12-01T01:58:14.884Z"
     },
     {
       "id": "skoda-warranty",
@@ -507,7 +507,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "contentHash": "615cd2398db0d0d68b55"
     },
@@ -518,7 +518,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "expectedPrice": 31250,
       "anchors": [
@@ -534,7 +534,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "contentHash": "1472e543de0660922eb6"
     },
@@ -545,7 +545,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "anchors": [
         "Kuga",
@@ -562,7 +562,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "contentHash": "a704db6151de005c9546"
     },
@@ -573,16 +573,16 @@
       "type": "Dealer pricing",
       "quality": "Dealer",
       "refreshHours": 24,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
-      "status": "current",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
+      "status": "changed",
       "expectedPrice": 34995,
       "anchors": [
         "HS Plug-in Hybrid",
         "Trophy"
       ],
-      "contentHash": "cdccf9cc0ad315789db7",
+      "contentHash": "e7c3edd8707891ba65ec",
       "observedPrice": 34995,
-      "observedAt": "2026-11-30T08:16:42.224Z"
+      "observedAt": "2026-12-01T01:58:14.884Z"
     },
     {
       "id": "mg-warranty",
@@ -591,14 +591,14 @@
       "type": "Warranty",
       "quality": "Dealer",
       "refreshHours": 168,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
-      "status": "current",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
+      "status": "changed",
       "anchors": [
         "MG",
         "7 years",
         "80,000 miles"
       ],
-      "contentHash": "e82c80d0298243aaa3ef"
+      "contentHash": "99fb36b80cbb542f2d65"
     },
     {
       "id": "gov-ev-grant",
@@ -607,7 +607,7 @@
       "type": "Government incentive",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "failed",
       "lastError": "HTTP 404"
     },
@@ -618,7 +618,7 @@
       "type": "Taxation",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "contentHash": "d280390a64795d4c4967"
     },
@@ -629,14 +629,14 @@
       "type": "Safety",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-11-30T08:16:42.224Z",
+      "lastChecked": "2026-12-01T01:58:14.884Z",
       "status": "current",
       "contentHash": "a4cddba1acd6539d049e"
     }
   ],
   "monitor": {
-    "lastRun": "2026-11-30T08:16:42.224Z",
-    "changedSources": 0,
+    "lastRun": "2026-12-01T01:58:14.884Z",
+    "changedSources": 4,
     "failedSources": 1
   }
 }
