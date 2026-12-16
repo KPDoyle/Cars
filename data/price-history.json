@@ -424,5 +424,13 @@
     "price": 34670,
     "previousPrice": 36245,
     "url": "https://www.toyota.co.uk/new-cars/c-hr-plus"
+  },
+  {
+    "checkedAt": "2026-12-16T21:01:18.025Z",
+    "sourceId": "kia-ev3-price",
+    "sourceName": "Kia UK EV3 pricing",
+    "price": 35462,
+    "previousPrice": 34555,
+    "url": "https://www.kia.com/uk/new-cars/ev3/pricing/"
   }
 ]
