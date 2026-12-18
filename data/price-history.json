@@ -456,5 +456,13 @@
     "price": 36245,
     "previousPrice": 34670,
     "url": "https://www.toyota.co.uk/new-cars/c-hr-plus"
+  },
+  {
+    "checkedAt": "2026-12-18T21:57:13.971Z",
+    "sourceId": "toyota-chrplus",
+    "sourceName": "Toyota UK C-HR+",
+    "price": 34670,
+    "previousPrice": 36245,
+    "url": "https://www.toyota.co.uk/new-cars/c-hr-plus"
   }
 ]
