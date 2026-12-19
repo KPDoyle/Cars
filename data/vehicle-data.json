@@ -366,7 +366,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "expectedPrice": 34555,
       "anchors": [
@@ -376,7 +376,7 @@
       ],
       "contentHash": "f597b4e849c703d95192",
       "observedPrice": 35462,
-      "observedAt": "2026-12-19T17:01:06.879Z"
+      "observedAt": "2026-12-19T21:15:15.850Z"
     },
     {
       "id": "kia-warranty",
@@ -385,7 +385,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "anchors": [
         "7 year",
@@ -401,8 +401,8 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
-      "status": "changed",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
+      "status": "current",
       "anchors": [
         "C-HR+",
         "Design",
@@ -411,7 +411,7 @@
       "expectedPrice": 36150,
       "contentHash": "48d00397d5d5d806f830",
       "observedPrice": 34670,
-      "observedAt": "2026-12-19T17:01:06.879Z"
+      "observedAt": "2026-12-19T21:15:15.850Z"
     },
     {
       "id": "toyota-rav4",
@@ -420,16 +420,16 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
-      "status": "current",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
+      "status": "changed",
       "expectedPrice": 43845,
       "anchors": [
         "RAV4",
         "Plug-in"
       ],
-      "contentHash": "b9a607794c2b708fb674",
+      "contentHash": "a47b549137bd53c07bd8",
       "observedPrice": 44195,
-      "observedAt": "2026-12-19T17:01:06.879Z"
+      "observedAt": "2026-12-19T21:15:15.850Z"
     },
     {
       "id": "toyota-warranty",
@@ -438,7 +438,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "anchors": [
         "10 years",
@@ -453,7 +453,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "expectedPrice": 33245,
       "anchors": [
@@ -462,7 +462,7 @@
       ],
       "contentHash": "756a7c87a0333d76e962",
       "observedPrice": 33245,
-      "observedAt": "2026-12-19T17:01:06.879Z",
+      "observedAt": "2026-12-19T21:15:15.850Z",
       "lastError": "HTTP 403"
     },
     {
@@ -472,7 +472,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "anchors": [
         "3 year",
@@ -489,7 +489,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "expectedPrice": 35450,
       "anchors": [
@@ -498,7 +498,7 @@
       ],
       "contentHash": "8b462e7438a46f367751",
       "observedPrice": 35195,
-      "observedAt": "2026-12-19T17:01:06.879Z",
+      "observedAt": "2026-12-19T21:15:15.850Z",
       "lastError": "fetch failed"
     },
     {
@@ -508,7 +508,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "contentHash": "615cd2398db0d0d68b55"
     },
@@ -519,7 +519,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "expectedPrice": 31250,
       "anchors": [
@@ -535,7 +535,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "contentHash": "67e0f4ae6a50c638b96e"
     },
@@ -546,7 +546,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "anchors": [
         "Kuga",
@@ -563,7 +563,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "contentHash": "834287790236a96a7768"
     },
@@ -574,7 +574,7 @@
       "type": "Dealer pricing",
       "quality": "Dealer",
       "refreshHours": 24,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "expectedPrice": 34995,
       "anchors": [
@@ -583,7 +583,7 @@
       ],
       "contentHash": "3c0612a7b43d5adae5d0",
       "observedPrice": 34995,
-      "observedAt": "2026-12-19T17:01:06.879Z"
+      "observedAt": "2026-12-19T21:15:15.850Z"
     },
     {
       "id": "mg-warranty",
@@ -592,7 +592,7 @@
       "type": "Warranty",
       "quality": "Dealer",
       "refreshHours": 168,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "anchors": [
         "MG",
@@ -608,7 +608,7 @@
       "type": "Government incentive",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "failed",
       "lastError": "HTTP 404"
     },
@@ -619,7 +619,7 @@
       "type": "Taxation",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "contentHash": "d280390a64795d4c4967"
     },
@@ -630,13 +630,13 @@
       "type": "Safety",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2026-12-19T17:01:06.879Z",
+      "lastChecked": "2026-12-19T21:15:15.850Z",
       "status": "current",
       "contentHash": "14b64d4dc75e7264a9e3"
     }
   ],
   "monitor": {
-    "lastRun": "2026-12-19T17:01:06.879Z",
+    "lastRun": "2026-12-19T21:15:15.850Z",
     "changedSources": 1,
     "failedSources": 1
   }
