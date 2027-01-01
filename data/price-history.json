@@ -464,5 +464,13 @@
     "price": 34670,
     "previousPrice": 36245,
     "url": "https://www.toyota.co.uk/new-cars/c-hr-plus"
+  },
+  {
+    "checkedAt": "2027-01-01T19:49:44.463Z",
+    "sourceId": "mg-hs",
+    "sourceName": "MG UK HS Plug-in Hybrid",
+    "price": 35095,
+    "previousPrice": 34995,
+    "url": "https://www.invictamotors.co.uk/mg/new-cars/hs-plug-in-hybrid/trophy"
   }
 ]
