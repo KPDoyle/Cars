@@ -366,7 +366,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "current",
       "expectedPrice": 34555,
       "anchors": [
@@ -376,7 +376,7 @@
       ],
       "contentHash": "d852bac63b03e87d12ae",
       "observedPrice": 35462,
-      "observedAt": "2027-01-02T06:06:19.804Z"
+      "observedAt": "2027-01-02T13:39:39.451Z"
     },
     {
       "id": "kia-warranty",
@@ -385,8 +385,8 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
-      "status": "changed",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
+      "status": "current",
       "anchors": [
         "7 year",
         "100,000"
@@ -401,8 +401,8 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
-      "status": "changed",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
+      "status": "current",
       "anchors": [
         "C-HR+",
         "Design",
@@ -411,7 +411,7 @@
       "expectedPrice": 36150,
       "contentHash": "efa55f94445d6c9f2c6f",
       "observedPrice": 34670,
-      "observedAt": "2027-01-02T06:06:19.804Z"
+      "observedAt": "2027-01-02T13:39:39.451Z"
     },
     {
       "id": "toyota-rav4",
@@ -420,16 +420,16 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "changed",
       "expectedPrice": 43845,
       "anchors": [
         "RAV4",
         "Plug-in"
       ],
-      "contentHash": "7be41a3ea70bbd70d228",
+      "contentHash": "c00f3a35469de2992bb2",
       "observedPrice": 44195,
-      "observedAt": "2027-01-02T06:06:19.804Z"
+      "observedAt": "2027-01-02T13:39:39.451Z"
     },
     {
       "id": "toyota-warranty",
@@ -438,7 +438,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "current",
       "anchors": [
         "10 years",
@@ -453,7 +453,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "current",
       "expectedPrice": 33245,
       "anchors": [
@@ -462,7 +462,7 @@
       ],
       "contentHash": "3ad4b6090bb1962193ee",
       "observedPrice": 33245,
-      "observedAt": "2027-01-02T06:06:19.804Z",
+      "observedAt": "2027-01-02T13:39:39.451Z",
       "lastError": "HTTP 403"
     },
     {
@@ -472,7 +472,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "current",
       "anchors": [
         "3 year",
@@ -489,7 +489,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "current",
       "expectedPrice": 35450,
       "anchors": [
@@ -498,7 +498,7 @@
       ],
       "contentHash": "d8ba1ac77e75045f706c",
       "observedPrice": 35195,
-      "observedAt": "2027-01-02T06:06:19.804Z",
+      "observedAt": "2027-01-02T13:39:39.451Z",
       "lastError": "fetch failed"
     },
     {
@@ -508,7 +508,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "current",
       "contentHash": "615cd2398db0d0d68b55"
     },
@@ -519,7 +519,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "current",
       "expectedPrice": 31250,
       "anchors": [
@@ -535,7 +535,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "current",
       "contentHash": "67e0f4ae6a50c638b96e"
     },
@@ -546,7 +546,7 @@
       "type": "Manufacturer pricing",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "current",
       "anchors": [
         "Kuga",
@@ -563,7 +563,7 @@
       "type": "Warranty",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "current",
       "contentHash": "834287790236a96a7768"
     },
@@ -574,16 +574,16 @@
       "type": "Dealer pricing",
       "quality": "Dealer",
       "refreshHours": 24,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
-      "status": "current",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
+      "status": "changed",
       "expectedPrice": 34995,
       "anchors": [
         "HS Plug-in Hybrid",
         "Trophy"
       ],
-      "contentHash": "966c7941cc17b97c6ac3",
+      "contentHash": "a4343d51777497866c9c",
       "observedPrice": 35095,
-      "observedAt": "2027-01-02T06:06:19.804Z"
+      "observedAt": "2027-01-02T13:39:39.451Z"
     },
     {
       "id": "mg-warranty",
@@ -592,14 +592,14 @@
       "type": "Warranty",
       "quality": "Dealer",
       "refreshHours": 168,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
-      "status": "current",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
+      "status": "changed",
       "anchors": [
         "MG",
         "7 years",
         "80,000 miles"
       ],
-      "contentHash": "29540ff2986d93bd35d9"
+      "contentHash": "f57521b64f0ca191f658"
     },
     {
       "id": "gov-ev-grant",
@@ -608,7 +608,7 @@
       "type": "Government incentive",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "failed",
       "lastError": "HTTP 404"
     },
@@ -619,7 +619,7 @@
       "type": "Taxation",
       "quality": "Primary",
       "refreshHours": 24,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "current",
       "contentHash": "d280390a64795d4c4967"
     },
@@ -630,13 +630,13 @@
       "type": "Safety",
       "quality": "Primary",
       "refreshHours": 168,
-      "lastChecked": "2027-01-02T06:06:19.804Z",
+      "lastChecked": "2027-01-02T13:39:39.451Z",
       "status": "current",
       "contentHash": "14b64d4dc75e7264a9e3"
     }
   ],
   "monitor": {
-    "lastRun": "2027-01-02T06:06:19.804Z",
+    "lastRun": "2027-01-02T13:39:39.451Z",
     "changedSources": 3,
     "failedSources": 1
   }
